@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard | Website Safety Checker</title>
+    <meta name="description" content="Check if a website is safe or a phishing attempt with PhishGuard.">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background animation element -->
+    <div class="background-animation"></div>
+    
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>PhishGuard</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero text-center fade-in">
+            <h1>Stay Safe from Phishing Attacks</h1>
+            <p class="subtitle">
+                Fraudulent websites trick you into revealing sensitive information by pretending to be legitimate services. 
+                Always verify before you trust.
+            </p>
+        </section>
+
+        <!-- Input Section -->
+        <section class="input-section fade-in delay-1">
+            <div class="search-box">
+                <i class="fa-solid fa-link input-icon"></i>
+                <input type="url" id="urlInput" placeholder="Enter website URL (e.g., example.com)" autocomplete="off">
+                <button id="checkBtn" class="btn-primary">
+                    <i class="fa-solid fa-magnifying-glass"></i> Check Safety
+                </button>
+            </div>
+            
+            <!-- Result Section -->
+            <div id="resultContainer" class="result-container hidden">
+                <div id="resultBox" class="result-box">
+                    <div class="result-icon">
+                        <i id="resultIcon" class="fa-solid fa-circle-notch fa-spin"></i>
+                    </div>
+                    <div class="result-text">
+                        <h3 id="resultTitle">Analyzing...</h3>
+                        <p id="resultDesc">Please wait while we check the domain.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features fade-in delay-2">
+            <h2>Why Choose PhishGuard?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Instant Safety Check</h3>
+                    <p>Get real-time analysis of any domain to ensure it's safe to browse.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                    <h3>Unsafe Domain Detection</h3>
+                    <p>We cross-reference URLs against continuously updated threat intelligence databases.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-bell"></i></div>
+                    <h3>User Alert System</h3>
+                    <p>Receive immediate visual warnings when encountering potentially malicious sites.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
